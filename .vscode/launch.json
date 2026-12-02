@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/harsh/learning_c",
-      "program": "c:/Users/harsh/learning_c/build/Debug/outDebug",
+      "cwd": "c:/Users/harsh/learning_c/C_Programming",
+      "program": "c:/Users/harsh/learning_c/C_Programming/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
