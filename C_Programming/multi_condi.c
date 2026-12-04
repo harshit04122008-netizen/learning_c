@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main()
+{
+    int age = 24;
+    if (age >= 18 && age <= 65) 
+    {
+        printf("You are an adult.\n");
+    } 
+    else if (age < 18) 
+    {
+        printf("You are a minor.\n");
+    } 
+    else 
+    {
+        printf("You are a senior citizen.\n");
+    }
+    return 0;
+}
