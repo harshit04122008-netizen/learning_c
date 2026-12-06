@@ -3,7 +3,8 @@
 void print(){
     printf("Hello, World!");
 }
-void main()
+int main()
 {
     print();
+    return 0;
 }
